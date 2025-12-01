@@ -1,0 +1,125 @@
+﻿<Window x:Class="AppКт14.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AppКт14"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="1320" Width="800">
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="1. Столица России?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q1" Content="Москоу" Tag="1"/>
+                    <RadioButton GroupName="q1" Content="Лондон"/>
+                    <RadioButton GroupName="q1" Content="Чили"/>
+                </StackPanel>
+
+                <TextBlock Text="2. 2 + 2 = ?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q2" Content="3"/>
+                    <RadioButton GroupName="q2" Content="4" Tag="1"/>
+                    <RadioButton GroupName="q2" Content="5"/>
+                </StackPanel>
+
+                <TextBlock Text="3. 5 в квадрате?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q3" Content="15"/>
+                    <RadioButton GroupName="q3" Content="25" Tag="1"/>
+                    <RadioButton GroupName="q3" Content="36"/>
+                </StackPanel>
+
+                <TextBlock Text="4. Сколько лапок у паука?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q4" Content="4"/>
+                    <RadioButton GroupName="q4" Content="6"/>
+                    <RadioButton GroupName="q4" Content="8" Tag="1"/>
+                </StackPanel>
+
+                <TextBlock Text="5. Какой металл самый лёгкий?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q5" Content="Золото"/>
+                    <RadioButton GroupName="q5" Content="Литий" Tag="1"/>
+                    <RadioButton GroupName="q5" Content="Медь"/>
+                </StackPanel>
+
+                <TextBlock Text="6. Кто написал 'Евгений Онегин'?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q6" Content="Гоголь"/>
+                    <RadioButton GroupName="q6" Content="Пушкин" Tag="1"/>
+                    <RadioButton GroupName="q6" Content="Толстой"/>
+                </StackPanel>
+
+                <TextBlock Text="7. Самый глубокий океан?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q7" Content="Индийский"/>
+                    <RadioButton GroupName="q7" Content="Атлантический"/>
+                    <RadioButton GroupName="q7" Content="Тихий" Tag="1"/>
+                </StackPanel>
+
+                <TextBlock Text="8. В каком году было крещение Руси?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q8" Content="988" Tag="1"/>
+                    <RadioButton GroupName="q8" Content="902"/>
+                    <RadioButton GroupName="q8" Content="1066"/>
+                </StackPanel>
+
+                <TextBlock Text="9. Какой химический элемент обозначается символом О?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q9" Content="Кислород" Tag="1"/>
+                    <RadioButton GroupName="q9" Content="Азот"/>
+                    <RadioButton GroupName="q9" Content="Углекислый газ"/>
+                </StackPanel>
+
+                <TextBlock Text="10. Как зовут президента Франции?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q10" Content="Субо Братиииш"/>
+                    <RadioButton GroupName="q10" Content="Эммануэль Макрон" Tag="1"/>
+                    <RadioButton GroupName="q10" Content="Стивен Хокинг"/>
+                </StackPanel>
+
+                <TextBlock Text="11. Самая длинная река?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q11" Content="Амазонка" Tag="1"/>
+                    <RadioButton GroupName="q11" Content="Волга"/>
+                    <RadioButton GroupName="q11" Content="Нева"/>
+                </StackPanel>
+
+                <TextBlock Text="12. Геймдев умрет в нищите?" FontWeight="Bold"/>
+                <StackPanel Margin="0 5 0 15">
+                    <RadioButton GroupName="q12" Content="Да" Tag="1"/>
+                    <RadioButton GroupName="q12" Content="Нет"/>
+                    <RadioButton GroupName="q12" Content="НООООУУУ"/>
+                </StackPanel>
+                
+                <TextBlock Text="13. Кто написал 'Война и мир'?" FontWeight="Bold"/>
+        <StackPanel Margin="0 5 0 15">
+            <RadioButton GroupName="q13" Content="Толстой" Tag="1"/>
+            <RadioButton GroupName="q13" Content="Пушкин"/>
+            <RadioButton GroupName="q13" Content="Достоевский"/>
+        </StackPanel>
+
+        <TextBlock Text="14. Как называется основной закон государства?" FontWeight="Bold"/>
+        <StackPanel Margin="0 5 0 15">
+            <RadioButton GroupName="q14" Content="Котституция" Tag="1"/>
+            <RadioButton GroupName="q14" Content="УК РФ"/>
+            <RadioButton GroupName="q14" Content="МАХ"/>
+        </StackPanel>
+
+        <TextBlock Text="15. Какая страна самая большая по территории?" FontWeight="Bold"/>
+        <StackPanel Margin="0 5 0 15">
+            <RadioButton GroupName="q15" Content="Китай"/>
+            <RadioButton GroupName="q15" Content="Россия" Tag="1"/>
+            <RadioButton GroupName="q15" Content="США"/>
+        </StackPanel>
+
+        <Button Content="Завершить тест"
+                 Height="40" Width="200" Margin="0 20 0 20"
+                 HorizontalAlignment="Center"
+                 Click="Finish_Click"/>
+
+        </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>

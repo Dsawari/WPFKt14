@@ -1,0 +1,5 @@
+C:\Users\Evgeniy\source\repos\AppКт14\AppКт14\obj\Debug\AppКт14.csproj.AssemblyReference.cache
+C:\Users\Evgeniy\source\repos\AppКт14\AppКт14\obj\Debug\MainWindow.g.cs
+C:\Users\Evgeniy\source\repos\AppКт14\AppКт14\obj\Debug\App.g.cs
+C:\Users\Evgeniy\source\repos\AppКт14\AppКт14\obj\Debug\AppКт14_MarkupCompile.cache
+C:\Users\Evgeniy\source\repos\AppКт14\AppКт14\obj\Debug\AppКт14_MarkupCompile.lref
